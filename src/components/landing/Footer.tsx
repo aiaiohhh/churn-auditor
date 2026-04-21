@@ -44,6 +44,14 @@ export function Footer() {
           >
             GitHub
           </a>
+          <a
+            href="https://aiaiohhh.com/portfolio?utm_source=churn-auditor.vercel.app&utm_medium=footer"
+            target="_blank"
+            rel="noopener"
+            className="transition-colors hover:text-foreground"
+          >
+            Built by AiAiOHHH
+          </a>
         </div>
       </div>
     </footer>

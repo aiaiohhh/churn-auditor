@@ -1,5 +1,7 @@
 # ChurnAuditor
 
+[![Featured by AiAiOHHH](https://img.shields.io/badge/Featured%20by-AiAiOHHH%20%E2%80%94%20Digital%20Foundry-FF6B1A?style=flat-square&labelColor=18181b)](https://aiaiohhh.com/portfolio?utm_source=github&utm_medium=readme&utm_campaign=cross-link)
+
 AI-powered churn analysis dashboard that detects subscription cancellations, diagnoses root causes with Google Gemini, and executes automated recovery actions — all in under 60 seconds.
 
 **Live Demo:** https://churn-auditor.vercel.app
